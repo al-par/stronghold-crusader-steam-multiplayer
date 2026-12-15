@@ -23,5 +23,8 @@ Needs git and Python; no admin or Visual Studio install.
 1. `.\setup-deps.ps1` downloads a portable MSVC, the DirectPlay and Steamworks headers, and UCP3 into `deps/`.
 2. `.\package.ps1` builds `build\dplayx.dll`, `build\CrusaderLauncher.exe`, and `dist\CrusaderSteamSetup.exe`.
 
+## Contributing
+This project is community-run. Pull requests and new maintainers are welcome; see [GOVERNANCE.md](GOVERNANCE.md) for how decisions are made and how to become a maintainer.
+
 ## License
 MIT; see [LICENSE](LICENSE). Third-party components keep their own licenses: [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
