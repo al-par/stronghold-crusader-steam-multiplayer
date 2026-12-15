@@ -129,13 +129,6 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, LPWSTR, int)
 		commandLine = L"\"" + gameExe + L"\" " + commandLine;
 	}
 
-	// Accepted lobby invites arrive as "+connect_lobby <id>"; the game only knows
-	// "+connect <address>", which RedirectPlay resolves to the Steam lobby.
-	for (size_t pos; (pos = commandLine.find(L"+connect_lobby")) != std::wstring::npos;)
-	{
-		commandLine.replace(pos, wcslen(L"+connect_lobby"), L"+connect");
-	}
-
 	RemoveElevatingLayers(gameExe);
 
 	std::wstring const gameDir = Directory(gameExe);
