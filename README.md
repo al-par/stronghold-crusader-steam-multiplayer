@@ -24,4 +24,4 @@ Needs git and Python; no admin or Visual Studio install.
 2. `.\package.ps1` builds `build\dplayx.dll`, `build\CrusaderLauncher.exe`, and `dist\CrusaderSteamSetup.exe`.
 
 ## License
-MIT; see [LICENSE](LICENSE) for this project and the third-party components.
+MIT; see [LICENSE](LICENSE). Third-party components keep their own licenses: [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).

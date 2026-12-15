@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Third-party components keep their own licenses:
-- redirectplay-src/: RedirectPlay, MIT, Copyright (c) 2023 Torsten Strunck (see redirectplay-src/License.txt)
-- redirectplay-src/External/MinHook/: MinHook, BSD 2-Clause (see its LICENSE.txt)
-- Unofficial Crusader Patch 3 (bundled in release builds only): GPL-3.0,
-  source at https://github.com/UnofficialCrusaderPatch/UnofficialCrusaderPatch3
-- Steamworks steam_api redistributable: Valve Corporation
