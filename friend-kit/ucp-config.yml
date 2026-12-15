@@ -1,0 +1,34 @@
+meta:
+  version: 1.0.0
+active: true
+config-sparse:
+  modules:
+    graphicsApiReplacer:
+      config:
+        window:
+          type: borderlessFullscreen
+  plugins: {}
+  load-order:
+    - extension: winProcHandler
+      version: 0.2.0
+    - extension: graphicsApiReplacer
+      version: 1.3.0
+config-full:
+  modules:
+    winProcHandler:
+      config: {}
+    graphicsApiReplacer:
+      config:
+        window:
+          type: borderlessFullscreen
+          continueOutOfFocus: render
+        graphic:
+          api: DirectX
+          filterLinear: true
+          vsync: true
+  plugins: {}
+  load-order:
+    - extension: winProcHandler
+      version: 0.2.0
+    - extension: graphicsApiReplacer
+      version: 1.3.0

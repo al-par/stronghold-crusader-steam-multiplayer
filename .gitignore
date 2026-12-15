@@ -1,0 +1,7 @@
+/build/
+/dist/
+/deps/*
+!/deps/portable-msvc.py
+/redirectplay/
+/*.zip
+*.log
